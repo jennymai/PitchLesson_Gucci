@@ -1,0 +1,1201 @@
+{
+	"config": {
+		"colors": {
+			"background": "#68210C",
+			"experimental": false,
+			"text": "#FFFFFF"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FAFAFA;\n  --secondary-palette-colour: #68210C;\n  --primary-font-colour: #333333;\n  --secondary-font-colour: #FFFFFF;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}",
+		"direction": "ltr",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": true,
+		"soundDisabled": false,
+		"language": "en"
+	},
+	"slides": [
+		{
+			"id": "9695bc1a-431d-9b1d-62a4-b8d5256ecf00",
+			"type": "image-slider",
+			"subtype": "multiple",
+			"name": 0,
+			"displayIndex": 0,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "9695bc1a-431d-9b1d-62a4-b8d5256ecf00"
+			},
+			"data": {
+				"prompt": "Swipe up to see more",
+				"items": [
+					{
+						"content": "fit_content_assets/80b449e7-176a-1347-f19b-a29d6d83e826.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": null,
+						"caption": "#### Gucci Showtime Campaign\n# The Zumi Handbag",
+						"imagePosition": "Cover",
+						"captionStyle": "Dark"
+					},
+					{
+						"content": "fit_content_assets/f9f911e8-0669-6ff1-fb70-b5369f899cfd.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "### The SS'19 Collection is an homage to the beginnings of **celebrity culture** and the **golden age of Hollywood musicals.**",
+						"imagePosition": "Cover",
+						"captionStyle": "Dark"
+					},
+					{
+						"content": "fit_content_assets/eeedf861-732b-856f-0f0d-b4d90fa9ca61.jpg",
+						"contentType": "text",
+						"position": "Middle",
+						"color": "",
+						"caption": "### The **Gucci Showtime campaign** focuses on the joyful and playful spirit of the era.",
+						"imagePosition": "Cover",
+						"captionStyle": "Dark"
+					},
+					{
+						"content": "fit_content_assets/43015c38-b617-a463-ce63-9a81539c75bf.jpg",
+						"contentType": "text",
+						"position": "Bottom",
+						"color": "",
+						"caption": "### Learn more about the **design inspiration** in the following campaign video.",
+						"imagePosition": "Cover",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": false,
+				"doneText": "Ok, I'm done",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "54772727-3a42-8e1e-6fb0-1c339db67049",
+			"type": "video",
+			"subtype": "default",
+			"name": 1,
+			"displayIndex": 0,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "54772727-3a42-8e1e-6fb0-1c339db67049"
+			},
+			"data": {
+				"prompt": "Watch the video to continue",
+				"url": "fit_content_assets/cfb8817e-adc4-cec5-f182-a71d4c89b90e.mp4",
+				"streamUrl": null,
+				"showSkipButton": true,
+				"stream": true,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 0,
+				"doneText": null,
+				"title": "Video",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "ab830ecd-304e-5e23-37a4-d63dc3555ca7",
+			"type": "missing-word",
+			"subtype": "missing-word",
+			"name": 2,
+			"displayIndex": 0,
+			"templateName": "Missing words",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "The Gucci Showtime campaign is a homage to the beginnings of celebrity culture and the golden age of musicals . ",
+							"content": "celebrity",
+							"questionId": "f90f29b5-9c01-4c04-a00e-ecbb3e2b5894",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "celebrity",
+								"correct": true,
+								"answerId": "84dcce16-f6a0-4c60-9b90-9059919ac5a7",
+								"type": "text"
+							},
+							{
+								"content": "musicals",
+								"correct": false,
+								"answerId": "50c37b06-e3ac-42c6-8e00-585e9ef84eab",
+								"type": "text"
+							},
+							{
+								"content": "ballet",
+								"correct": false,
+								"answerId": "5f05c976-905e-483b-b2d4-c140a7b00459",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "The Gucci Showtime campaign is a homage to the beginnings of celebrity culture and the golden age of musicals . ",
+							"content": "musicals",
+							"questionId": "7764074a-4438-4db6-965a-ebc31ac3ab0b",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "musicals",
+								"correct": true,
+								"answerId": "2b5f3bf4-2803-4ed5-8f36-1e5ad55375e5",
+								"type": "text"
+							},
+							{
+								"content": "celebrity",
+								"correct": false,
+								"answerId": "af1d4a22-e29a-4939-aed1-fe5726830c24",
+								"type": "text"
+							},
+							{
+								"content": "ballet",
+								"correct": false,
+								"answerId": "00848fad-6436-46cf-8af4-46cb8b67dea4",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "ab830ecd-304e-5e23-37a4-d63dc3555ca7"
+			},
+			"data": {
+				"words": [
+					"celebrity",
+					"musicals",
+					"ballet"
+				],
+				"doneText": "Ok, I'm done",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Not quite...",
+					"correct": "That's correct!",
+					"text": "The Gucci Showtime campaign is a homage to the beginnings of **celebrity** culture and the golden age of **musicals**. ",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Drag in the missing words",
+				"title": "The Gucci Showtime campaign is a homage to the beginnings of celebrity culture and the golden age of musicals . ",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "e7327074-8f14-3ff1-51d8-ffa823d1801d",
+			"type": "scratch-to-reveal",
+			"subtype": "scratch-to-reveal",
+			"name": 3,
+			"displayIndex": 0,
+			"templateName": "Scratch to reveal",
+			"templateDescription": "Scratch to reveal the content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "e7327074-8f14-3ff1-51d8-ffa823d1801d"
+			},
+			"data": {
+				"before": {
+					"label": "**Who is the Zumi bag named after?**",
+					"content": "fit_content_assets/68be6778-402e-ba7c-5635-1a19336cc1f0.jpg",
+					"contentType": "image"
+				},
+				"after": {
+					"label": "The **Gucci Zumi line takes its name from actress and experimental musician Zumi Rosow**, who walked the Spring Summer 2019 runway carrying the bag.",
+					"content": "fit_content_assets/c1071442-5cf9-9bb0-84eb-98a798f0a723.jpg",
+					"contentType": "image"
+				},
+				"canvasBackground": "",
+				"prompt": "Scratch to reveal the content",
+				"doneText": "Ok, I'm done",
+				"title": "The Zumi Handbag",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "402712a1-1eff-59a5-2bd2-80d45a7a0390",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 4,
+			"displayIndex": 0,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "402712a1-1eff-59a5-2bd2-80d45a7a0390"
+			},
+			"data": {
+				"doneText": "Ok, I'm done",
+				"zoom": false,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/17798a98-36f1-d56f-9265-5beb0d203768.png",
+				"prompt": "Explore each region of the image",
+				"appearance": {
+					"waypointColor": "White"
+				},
+				"lightbox": {
+					"background": "black",
+					"textColor": "White"
+				},
+				"waypoints": [
+					{
+						"image": "fit_content_assets/19927e7b-f31d-c40e-515e-b28fd41e9b89.jpg",
+						"caption": "## **Shiny Gold & Silver-toned Hardware**\nThe Interlocking G Horsebit – the hardware is replicated from a rare piece from the Gucci archives, chosen for its contemporary appeal.\n",
+						"narration": null,
+						"region": {
+							"yMax": 0.5339999389648438,
+							"xMax": 0.6413644409179687,
+							"yMin": 0.38336456298828125,
+							"xMin": 0.33108317057291664
+						}
+					},
+					{
+						"image": "fit_content_assets/9ddee3b2-8f02-c782-8bc2-883da94345ac.jpg",
+						"caption": "## **Double Lock Closure**\nThe top opening frame features a hinged lock on each side for a secure closure.",
+						"narration": null,
+						"region": {
+							"yMax": 0.49319793701171877,
+							"xMax": 0.31261464436848957,
+							"yMin": 0.26203125,
+							"xMin": 0.07227091471354166
+						}
+					},
+					{
+						"image": "fit_content_assets/0541af91-ce7d-dbdf-2433-7321de201c82.jpg",
+						"caption": "## **Straps**\nA detachable strap creates multifunctionality, doubling as a shoulder bag.",
+						"narration": null,
+						"region": {
+							"yMax": 0.7795729573567708,
+							"xMax": 0.985645751953125,
+							"yMin": 0.5860521443684896,
+							"xMin": 0.7941143798828125
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "1a7bd10e-d55a-c422-5f24-59129d324ee7",
+			"type": "image-collection",
+			"subtype": "image-collection",
+			"name": 5,
+			"displayIndex": 0,
+			"templateName": "Image collection",
+			"templateDescription": "Select an image to see more detail",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "1a7bd10e-d55a-c422-5f24-59129d324ee7"
+			},
+			"data": {
+				"prompt": "Select each image for more details",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"content": "## **Smooth Leather**\n### **Medium $3,980**\n*Dark Green, Black, Hibiscus*",
+						"image": "fit_content_assets/2e095cfc-7622-82e4-3745-d7c0e6bec994.png",
+						"narration": null
+					},
+					{
+						"content": "## **Grainy Leather**\n### **Small $3,200**\n*Dark Green, Black, White*\n<br><br>\n### **Medium $3,980**\n*Dark Green, Black, White, Burgundy*",
+						"image": "fit_content_assets/20f74ea3-62b9-4c96-c858-a6af2950fb91.png",
+						"narration": null
+					},
+					{
+						"content": "## **Snake Skin**\n### **Small $4,900**\n*Cerise*\n<br><br>\n### **Medium $5,500**\n*Black, Taupe*",
+						"image": "fit_content_assets/ffa9a7d2-421d-a239-3814-ee2c80d3ad8e.png",
+						"narration": null
+					}
+				],
+				"doneText": "Ok, I'm done",
+				"title": "Key Product Details",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "a1dc1edd-7602-0556-828f-942d340f1832",
+			"type": "image-multiple-choice",
+			"subtype": "multiple-choice",
+			"name": 6,
+			"displayIndex": 0,
+			"templateName": "Select Image",
+			"templateDescription": "Select the correct image(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "What colours are the small Zumi handbag available in?",
+							"questionId": "4f353a1f-bde8-4829-9342-cd2371040071",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "fit_content_assets/855cb049-9962-fffd-6728-608d608c6777.png",
+								"correct": true,
+								"answerId": "1101a5ed-114d-45cd-84cb-a24580f54725",
+								"type": "image"
+							},
+							{
+								"content": "fit_content_assets/69076a97-15fd-0b22-04ea-f25c0bbff9f3.png",
+								"correct": false,
+								"answerId": "799f600f-d5c0-4040-be71-3013cc00b0f7",
+								"type": "image"
+							},
+							{
+								"content": "fit_content_assets/4327c791-59b5-71cc-378e-229fd7781716.png",
+								"correct": false,
+								"answerId": "16b7828a-4642-47ae-92c5-fd308efd0f48",
+								"type": "image"
+							},
+							{
+								"content": "fit_content_assets/28718a17-ffe7-15ab-1467-8138c12249f7.png",
+								"correct": false,
+								"answerId": "4cde108b-d809-41fa-b80a-d7fd2fbecc0e",
+								"type": "image"
+							}
+						]
+					}
+				],
+				"slideId": "a1dc1edd-7602-0556-828f-942d340f1832"
+			},
+			"data": {
+				"answers": [
+					{
+						"id": null,
+						"image": "fit_content_assets/855cb049-9962-fffd-6728-608d608c6777.png",
+						"correct": true
+					},
+					{
+						"id": null,
+						"image": "fit_content_assets/69076a97-15fd-0b22-04ea-f25c0bbff9f3.png",
+						"correct": false
+					},
+					{
+						"id": null,
+						"image": "fit_content_assets/4327c791-59b5-71cc-378e-229fd7781716.png",
+						"correct": false
+					},
+					{
+						"id": null,
+						"image": "fit_content_assets/28718a17-ffe7-15ab-1467-8138c12249f7.png",
+						"correct": false
+					}
+				],
+				"selectable": 4,
+				"reject": false,
+				"doneText": "Ok, I'm done",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Not quite...",
+					"correct": "That's correct!",
+					"text": "The small Zumi bag is available in the following colours:\n- Dark Green Grainy Leather\n- White Grainy Leather\n- Cerise Snakeskin",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Select the correct answers",
+				"title": "What colours are the small Zumi handbag available in?",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "5e93caea-b7ae-597a-bb42-2faf2eb40d52",
+			"type": "comparison",
+			"subtype": "compare-two",
+			"name": 7,
+			"displayIndex": 0,
+			"templateName": "Comparison",
+			"templateDescription": "Juxtapose two items in a slider",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "5e93caea-b7ae-597a-bb42-2faf2eb40d52"
+			},
+			"data": {
+				"before": {
+					"contentType": "image",
+					"content": "fit_content_assets/ac6d35ef-1cc2-54c3-421f-43d5b35f4737.jpg",
+					"label": "Recalling the colorful prints from the '70s, the Gucci Strawberry print appears throughout the Spring Summer 2019 collection, adding a playful feel. "
+				},
+				"after": {
+					"contentType": "image",
+					"content": "fit_content_assets/7b74c869-0b4e-8e41-6201-64f003905792.png",
+					"label": "**Gucci Zumi Strawberry Print Bag** <br>\nSize: Medium <br>\nPrice: $4,500"
+				},
+				"startPosition": "Before - Start with the first section visible",
+				"prompt": "Drag to compare the content",
+				"doneText": "Ok, I'm done",
+				"title": "Zumi Strawberry Print Bag",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "efaba6f3-1bc5-3f90-7d12-c0418b65720c",
+			"type": "drag-to-match",
+			"subtype": "classify-three-into-two",
+			"name": 8,
+			"displayIndex": 0,
+			"templateName": "Drag to match",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "Match these medium sized Zumi hand bags with their correct price",
+							"content": "fit_content_assets/9803505c-ecb7-467d-54cc-43447da908b5.png",
+							"questionId": "36e99aa4-44fd-4cc8-909c-32eb35b24160",
+							"type": "image"
+						},
+						"answers": [
+							{
+								"content": "$3,980",
+								"correct": true,
+								"answerId": "3b2eaf6e-ad14-4c5a-806c-5ea3cde1223c",
+								"type": "text"
+							},
+							{
+								"content": "$3,980",
+								"correct": false,
+								"answerId": "603f955f-e484-45f5-822b-7b6c159d7e21",
+								"type": "text"
+							},
+							{
+								"content": "$4,500",
+								"correct": false,
+								"answerId": "6c2b74d9-9a7b-4c63-ba9d-580a702a1f81",
+								"type": "text"
+							},
+							{
+								"content": "$5,500",
+								"correct": false,
+								"answerId": "01fa4183-15b1-4e97-bcf1-be8e3a0b84b4",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "Match these medium sized Zumi hand bags with their correct price",
+							"content": "fit_content_assets/681ee419-f8b8-a2ce-33c8-2e3a5ed668bd.png",
+							"questionId": "3f9029c6-2a5c-4baa-86d6-59ec6392ed46",
+							"type": "image"
+						},
+						"answers": [
+							{
+								"content": "$3,980",
+								"correct": true,
+								"answerId": "bcc7c50a-7a55-441a-8ec6-e203eb63467b",
+								"type": "text"
+							},
+							{
+								"content": "$3,980",
+								"correct": false,
+								"answerId": "5a3c951f-a14a-4127-a008-b87d8aaa826a",
+								"type": "text"
+							},
+							{
+								"content": "$4,500",
+								"correct": false,
+								"answerId": "6873d2fd-96c3-4dec-bad8-8f953cea0b20",
+								"type": "text"
+							},
+							{
+								"content": "$5,500",
+								"correct": false,
+								"answerId": "6c9cfa39-b3c2-463d-bf07-420abb9393b4",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "Match these medium sized Zumi hand bags with their correct price",
+							"content": "fit_content_assets/9ceb160e-2897-6f7f-2914-e0de424a64d2.png",
+							"questionId": "822720ff-4091-4eda-a1c1-d94029399359",
+							"type": "image"
+						},
+						"answers": [
+							{
+								"content": "$4,500",
+								"correct": true,
+								"answerId": "b3665e76-f63f-49ad-b2a0-d8e6838d183d",
+								"type": "text"
+							},
+							{
+								"content": "$3,980",
+								"correct": false,
+								"answerId": "9ffcf7a9-17cb-49e5-9aa5-a0ff2a470471",
+								"type": "text"
+							},
+							{
+								"content": "$3,980",
+								"correct": false,
+								"answerId": "26f133e9-52aa-41b5-ada6-47691594cdd2",
+								"type": "text"
+							},
+							{
+								"content": "$5,500",
+								"correct": false,
+								"answerId": "8ae2c222-5879-4d8f-b9f0-cb12ed288c5d",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "Match these medium sized Zumi hand bags with their correct price",
+							"content": "fit_content_assets/b7eaecff-b87d-c78a-a2ed-f25e44363efb.png",
+							"questionId": "24e1e40c-d6fa-4185-93c5-38de9aeab803",
+							"type": "image"
+						},
+						"answers": [
+							{
+								"content": "$5,500",
+								"correct": true,
+								"answerId": "f5009035-79f6-4da2-8981-5beb096b6c12",
+								"type": "text"
+							},
+							{
+								"content": "$3,980",
+								"correct": false,
+								"answerId": "934929a7-9cc8-4e0b-81ff-1e2cf3b176b0",
+								"type": "text"
+							},
+							{
+								"content": "$3,980",
+								"correct": false,
+								"answerId": "fbaf2e08-b063-4203-bc03-a7133ed1e91f",
+								"type": "text"
+							},
+							{
+								"content": "$4,500",
+								"correct": false,
+								"answerId": "1e765be0-8068-4ac6-8997-550c2cb0a3f7",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "efaba6f3-1bc5-3f90-7d12-c0418b65720c"
+			},
+			"data": {
+				"reject": false,
+				"list": [
+					{
+						"name": "$3,980",
+						"nameType": "text",
+						"image": "fit_content_assets/9803505c-ecb7-467d-54cc-43447da908b5.png",
+						"imageType": "image"
+					},
+					{
+						"name": "$3,980",
+						"nameType": "text",
+						"image": "fit_content_assets/681ee419-f8b8-a2ce-33c8-2e3a5ed668bd.png",
+						"imageType": "image"
+					},
+					{
+						"name": "$4,500",
+						"nameType": "text",
+						"image": "fit_content_assets/9ceb160e-2897-6f7f-2914-e0de424a64d2.png",
+						"imageType": "image"
+					},
+					{
+						"name": "$5,500",
+						"nameType": "text",
+						"image": "fit_content_assets/b7eaecff-b87d-c78a-a2ed-f25e44363efb.png",
+						"imageType": "image"
+					}
+				],
+				"doneText": "Ok, I'm done",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Not quite...",
+					"correct": "That's correct!",
+					"text": "The correct prices for each of the medium Zumi bags are:\n- Smooth Leather - $3,980\n- Grainy Leather - $3,980\n- Strawberry Print - $4,500\n- Snake Skin - $5,500",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Drag the images to their labels",
+				"title": "Match these medium sized Zumi hand bags with their correct price",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "922bc759-c684-9c66-cdb8-f7413a4fab74",
+			"type": "image-waypoints",
+			"subtype": "guided",
+			"name": 9,
+			"displayIndex": 0,
+			"templateName": "Image waypoints",
+			"templateDescription": "Highlight important details in an image",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "922bc759-c684-9c66-cdb8-f7413a4fab74"
+			},
+			"data": {
+				"guided": true,
+				"doneText": "Ok, I'm done",
+				"url": "fit_content_assets/b21df7e0-a3a4-c01d-ec4e-9649a60b0dee.jpg",
+				"prompt": "Explore the image",
+				"appearance": {
+					"waypointColor": "White"
+				},
+				"lightbox": {
+					"background": "#E7E7E7",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": null,
+						"caption": "## **Cross-selling the Zumi**\nThe Zumi is a versatile bag that can be styled with any formal or casual outfit. ",
+						"narration": null,
+						"region": {
+							"yMax": 0.9094480387369792,
+							"xMax": 0.7427811686197917,
+							"yMin": 0.3122813161214193,
+							"xMin": 0.17280207316080728
+						}
+					},
+					{
+						"image": null,
+						"caption": "The **Taupe Snakeskin in medium** ($5,500), it's the perfect accompaniment to any outfit.",
+						"narration": null,
+						"region": {
+							"yMax": 0.8355104064941407,
+							"xMax": 0.704624989827474,
+							"yMin": 0.5010208129882813,
+							"xMin": 0.3006561787923177
+						}
+					},
+					{
+						"image": null,
+						"caption": "The outfit is finished with a pair of **Lion hear earrings with the Interlocking G** ($1,190) and the **Metal necklace with crystals** ($3,900)",
+						"narration": null,
+						"region": {
+							"yMax": 0.36455215454101575,
+							"xMax": 0.6133334350585936,
+							"yMin": 0.11650004069010417,
+							"xMin": 0.3276875813802083
+						}
+					},
+					{
+						"image": null,
+						"caption": "",
+						"narration": "",
+						"region": {
+							"yMax": 1,
+							"xMax": 0.7909686279296874,
+							"yMin": 0.08340629577636718,
+							"xMin": 0.17173960367838542
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "09a3434e-6f91-06ca-abd0-1465806eb994",
+			"type": "game-true-or-false",
+			"subtype": "true-or-false",
+			"name": 10,
+			"displayIndex": 0,
+			"templateName": "Left or right",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "The Zumi is named after an actress and musician who walked in the SS'19 collection. ",
+							"questionId": "2962b041-4035-4bd5-96fb-31cfb0d3e31d",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "True",
+								"correct": true,
+								"answerId": "a84a1492-2460-47ed-873b-645cdf0a5a61",
+								"type": "text"
+							},
+							{
+								"content": "False",
+								"correct": false,
+								"answerId": "9941f14e-58ad-4528-83ee-5323f245a654",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"content": "The Zumi handbag is named after a famous singer who rose to fame in the 1950s",
+							"questionId": "127a52f3-8f21-442e-afef-06be85afb527",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "False",
+								"correct": true,
+								"answerId": "891d043e-412f-4ecd-bfcf-39628e72a0cb",
+								"type": "text"
+							},
+							{
+								"content": "True",
+								"correct": false,
+								"answerId": "4a5699e1-4fd4-4718-9ae2-cab2fd02bb94",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"content": "The Gucci Showtime campaign is a homage to the beginnings of celebrity culture and the golden age of musicals",
+							"questionId": "50bc9bfd-9089-4a66-964e-1a8717c1f718",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "True",
+								"correct": true,
+								"answerId": "7cd50910-ce47-42c8-8986-161d0ddb73a0",
+								"type": "text"
+							},
+							{
+								"content": "False",
+								"correct": false,
+								"answerId": "25d85b77-1155-4ee5-bb90-c45372d12428",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"content": "The Zumi collection can be identified by the iconic gold & silver-toned hardware",
+							"questionId": "39dcbdcd-8b5d-4a55-8c05-ba6ba63a4946",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "True",
+								"correct": true,
+								"answerId": "131be75d-3e53-4f4c-84c3-ee16227ea3c9",
+								"type": "text"
+							},
+							{
+								"content": "False",
+								"correct": false,
+								"answerId": "cf7c6f5e-bf64-4de8-8bdb-1e031d4de0cd",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"content": "Unique to the SS'19 collection is the Rose print artwork",
+							"questionId": "2cf2b43c-b428-4111-a4c5-13008051b064",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "False",
+								"correct": true,
+								"answerId": "471592e7-fca4-4495-a08d-68fd34cd11ec",
+								"type": "text"
+							},
+							{
+								"content": "True",
+								"correct": false,
+								"answerId": "69397a76-89e1-4503-aafd-a09d9e413222",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"content": "Small Zumi bags start at $2,980",
+							"questionId": "d89efdce-763c-4b88-aa07-9c79659de5d2",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "False",
+								"correct": true,
+								"answerId": "072c6471-ef7c-48f9-8468-e0f6e81929cf",
+								"type": "text"
+							},
+							{
+								"content": "True",
+								"correct": false,
+								"answerId": "d3416309-6840-47aa-b5e2-0877b761ee7e",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"content": "Snakeskin is only available in the medium size",
+							"questionId": "b9cd0f92-fea8-40de-b8da-285e6801f2be",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "False",
+								"correct": true,
+								"answerId": "b6cbdb36-cc8d-4e3f-bc5d-6d4ec5639f01",
+								"type": "text"
+							},
+							{
+								"content": "True",
+								"correct": false,
+								"answerId": "a9845c63-daa6-4065-afbf-e66a21ff3384",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"content": "The Snakeskin variation is only available in the following colours: black, taupe and cerise.",
+							"questionId": "cb9ff40a-555d-48d9-8b71-dbf5b42d9b86",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "True",
+								"correct": true,
+								"answerId": "8f731a69-541f-43fe-ab02-c1dda0bdc497",
+								"type": "text"
+							},
+							{
+								"content": "False",
+								"correct": false,
+								"answerId": "7599bb97-c1ce-42b2-a161-65547c6f6dcb",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"content": "The Strawberry print is unique to the SS'19 collection",
+							"questionId": "e869088c-09bb-4802-bc88-5d73a3cf83c0",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "True",
+								"correct": true,
+								"answerId": "aab6c637-5a04-4ca2-a557-e13bcbede2d8",
+								"type": "text"
+							},
+							{
+								"content": "False",
+								"correct": false,
+								"answerId": "4ada284f-e03d-4a3e-93cf-6ed4c11fe168",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"content": "The Zumi is a versatile bag that can be styled with any casual or formal outfit. ",
+							"questionId": "36fa65cc-dc08-497f-8b03-7efd58648d80",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "True",
+								"correct": true,
+								"answerId": "08362484-5055-4538-8266-3be9e67cea2d",
+								"type": "text"
+							},
+							{
+								"content": "False",
+								"correct": false,
+								"answerId": "0c88bee9-fa09-42e0-b51b-167dd7b6bac8",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "09a3434e-6f91-06ca-abd0-1465806eb994"
+			},
+			"data": {
+				"statements": [
+					{
+						"text": "The Zumi is named after an actress and musician who walked in the SS'19 collection. ",
+						"true": true
+					},
+					{
+						"text": "The Zumi handbag is named after a famous singer who rose to fame in the 1950s",
+						"true": false
+					},
+					{
+						"text": "The Gucci Showtime campaign is a homage to the beginnings of celebrity culture and the golden age of musicals",
+						"true": true
+					},
+					{
+						"text": "The Zumi collection can be identified by the iconic gold & silver-toned hardware",
+						"true": true
+					},
+					{
+						"text": "Unique to the SS'19 collection is the Rose print artwork",
+						"true": false
+					},
+					{
+						"text": "Small Zumi bags start at $2,980",
+						"true": false
+					},
+					{
+						"text": "Snakeskin is only available in the medium size",
+						"true": false
+					},
+					{
+						"text": "The Snakeskin variation is only available in the following colours: black, taupe and cerise.",
+						"true": true
+					},
+					{
+						"text": "The Strawberry print is unique to the SS'19 collection",
+						"true": true
+					},
+					{
+						"text": "The Zumi is a versatile bag that can be styled with any casual or formal outfit. ",
+						"true": true
+					}
+				],
+				"falseText": "False",
+				"trueText": "True",
+				"doneText": "Move on",
+				"readyText": null,
+				"game": {
+					"timer": {
+						"limit": 10000,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": {
+						"max": 10000,
+						"min": 1000
+					}
+				},
+				"prompt": "Swipe to answer",
+				"description": "Which of these statements is true? Swipe the incorrect statements to the left and the true statements to the right.",
+				"title": "It's Showtime!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": 8,
+					"weighting": 1
+				},
+				"socialLearning": null,
+				"narration": null
+			}
+		},
+		{
+			"id": "3996483a-3ab4-6250-e6d0-0878f0091713",
+			"type": "slider-survey",
+			"subtype": "slider",
+			"name": 11,
+			"displayIndex": 0,
+			"templateName": "Slider",
+			"templateDescription": "Gather numerical feedback",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "3996483a-3ab4-6250-e6d0-0878f0091713"
+			},
+			"data": {
+				"slider": {
+					"min": 0,
+					"max": 5,
+					"prefix": "",
+					"suffix": "",
+					"increment": 1,
+					"decimals": 0,
+					"labels": 5,
+					"minLabel": "Strongly Disagree",
+					"maxLabel": "Strongly Agree"
+				},
+				"prompt": "Drag to select a response",
+				"question": {
+					"min": null,
+					"content": "I feel more confident in my knowledge of the Zumi handbag after completing this lesson.",
+					"contentType": "html",
+					"id": "37ab1c7b-c0fa-13d4-7d76-5117597c8082"
+				},
+				"doneText": "Ok, I'm done",
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		},
+		{
+			"id": "8772ab72-f78b-4590-93e5-c280c5e29bf4",
+			"type": "exit",
+			"subtype": "default",
+			"name": 12,
+			"displayIndex": 0,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "8772ab72-f78b-4590-93e5-c280c5e29bf4"
+			},
+			"data": {
+				"content": "Nice work. You've completed this lesson.",
+				"buttonText": "Exit Lesson",
+				"title": "That's it!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "Handbags",
+	"index": 0,
+	"scorm": true,
+	"id": "5d92e2102d6c170001811aee"
+}
